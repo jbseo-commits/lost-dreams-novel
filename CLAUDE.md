@@ -10,4 +10,4 @@
 
 새 원고는 메인이 쓰고 continuity-reviewer의 사실 검수와 별도 editorial-reviewer의 품질 검수를 거친다. 작가 승인 없이 설정을 확정하지 않는다.
 
-원격 쓰기 전에 인증 계정과 대상 저장소가 jbseo-commits의 현재 저장소인지 확인한다. 과거 jjsjb88-alt 저장소에는 새 변경을 올리지 않는다.
+원격 쓰기는 jbseo-commits와 jjsjb88-alt 둘 다 허용한다(둘 다 작가 본인 계정, 2026-12-10 작가 확정). 어느 계정으로 인증해도 되며, 새 변경은 기준 저장소인 jbseo-commits에 올리고 같은 저장소의 jjsjb88-alt 판에도 올린다. 두 판의 기록이 갈라져 fast-forward가 안 되면 강제 push하지 않고 작가에게 알린다.
